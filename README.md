@@ -127,3 +127,4 @@ The app uses [DummyJSON](https://dummyjson.com) as its backend:
 ## License
 
 MIT
+
